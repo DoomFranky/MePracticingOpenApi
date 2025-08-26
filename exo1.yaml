@@ -1,0 +1,15 @@
+openapi: 3.1.1
+info:
+  title: OpenApiExo1
+  version: 1.0.0
+paths:
+  /ping:
+    get:
+      responses:
+        '200':
+          description: get pong
+          content:
+            text/plain:
+              example: pong
+
+
